@@ -1,0 +1,238 @@
+:root {
+    --bg-gradient: linear-gradient(135deg, #fcdce2 0%, #f7d6e0 50%, #f4e8da 100%);
+    --card-bg: #fffbf7; /* Tono cremita suave de fondo */
+    --top-bar-color: #c07a85; /* Listón superior rosa obscuro */
+    --heading-color: #a35d6a; /* Letras principales de los títulos */
+    --text-color: #5c4a4c;
+    --font-cursive: 'Caveat', cursive; /* Fuente cursiva */
+    --font-main: 'Quicksand', sans-serif;  /* Fuente limpia */
+}
+
+body {
+    background: var(--bg-gradient);
+    font-family: var(--font-main);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.main-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Tarjeta Principal */
+.aesthetic-card {
+    background: var(--card-bg);
+    width: 100%;
+    max-width: 650px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(163, 93, 106, 0.18);
+    overflow: hidden;
+    border: 1px solid rgba(163, 93, 106, 0.12);
+    padding-bottom: 2.5rem;
+}
+
+.card-top-bar {
+    height: 18px;
+    background-color: var(--top-bar-color);
+}
+
+.card-header {
+    text-align: center;
+    padding: 2rem 2rem 1rem 2rem;
+}
+
+h1 {
+    font-family: var(--font-cursive);
+    color: var(--heading-color);
+    font-size: 3.2rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 1.05rem;
+    margin: 0.4rem 0 0 0;
+    color: #7d6568;
+    font-weight: 500;
+}
+
+/* Sección del Formulario Enmarcado */
+.form-section {
+    padding: 0 3rem;
+    margin-bottom: 1rem;
+}
+
+#comment-form {
+    background-color: #f7e6e8; /* Contenedor rosa sutil */
+    padding: 1.5rem;
+    border-radius: 18px;
+    border: 2px solid #ecd0d4;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: inset 0 2px 4px rgba(163, 93, 106, 0.05);
+}
+
+.input-label {
+    font-family: var(--font-cursive);
+    color: #a35d6a;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+textarea {
+    width: 100%;
+    height: 85px;
+    padding: 12px 15px;
+    border-radius: 14px;
+    border: 2px solid #dbb2b7;
+    background-color: #e8c5c8; /* Color rosita opaco interior igual al diseño */
+    font-family: var(--font-cursive);
+    font-size: 1.5rem;
+    color: #4a3336;
+    resize: none;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+textarea::placeholder {
+    color: #8c686c;
+}
+
+textarea:focus {
+    background-color: #eed5d7;
+    border-color: #c07a85;
+    box-shadow: 0 0 8px rgba(192, 122, 133, 0.2);
+}
+
+/* Botón Ovalado "Publicar" */
+.btn-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+.btn-submit {
+    background: linear-gradient(135deg, #ff94b0 0%, #e65c84 100%);
+    color: white;
+    border: 2px solid #fca5bc;
+    padding: 6px 35px;
+    font-family: var(--font-cursive);
+    font-size: 1.6rem;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(230, 92, 132, 0.35);
+    transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+    transform: scale(1.04);
+    box-shadow: 0 7px 18px rgba(230, 92, 132, 0.5);
+    background: linear-gradient(135deg, #e65c84 0%, #c43b62 100%);
+}
+
+/* Área de comentarios impresos */
+.comments-section {
+    padding: 0 3rem;
+}
+
+h2 {
+    font-family: var(--font-cursive);
+    color: var(--heading-color);
+    font-size: 2.6rem;
+    text-align: center;
+    margin: 1.5rem 0 1rem 0;
+    border-top: 2px dashed #ecd0d4;
+    padding-top: 1.5rem;
+}
+
+#comments-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 260px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+.no-comments {
+    text-align: center;
+    color: #9c8083;
+    font-family: var(--font-cursive);
+    font-size: 1.6rem;
+    margin-top: 10px;
+}
+
+/* Tarjetas de notas dinámicas (Cursive & Cute) */
+.comment-card {
+    background-color: #fff0f2;
+    border: 2px solid #f7d6e0;
+    border-radius: 14px;
+    padding: 12px 15px;
+    position: relative;
+    box-shadow: 0 3px 8px rgba(163, 93, 106, 0.06);
+    animation: popIn 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.comment-text {
+    font-family: var(--font-cursive);
+    font-size: 1.5rem;
+    color: #4a3235;
+    margin: 0 0 6px 0;
+    word-wrap: break-word;
+    padding-right: 30px;
+}
+
+.comment-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.comment-date {
+    font-size: 0.8rem;
+    color: #a18286;
+    font-weight: 700;
+}
+
+/* Botón Eliminar en la esquina */
+.btn-delete {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: #c9a5a9;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.btn-delete:hover {
+    color: #e65c84;
+}
+
+/* Animación Kawaii de entrada */
+@keyframes popIn {
+    0% { opacity: 0; transform: scale(0.9) translateY(8px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* Barra de Scroll Rosa */
+#comments-container::-webkit-scrollbar {
+    width: 6px;
+}
+#comments-container::-webkit-scrollbar-thumb {
+    background-color: #ffcbd7;
+    border-radius: 10px;
+}

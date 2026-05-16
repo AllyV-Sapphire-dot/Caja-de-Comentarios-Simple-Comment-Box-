@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidad de Notas ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="main-wrapper">
+        <div class="aesthetic-card">
+            
+            <div class="card-top-bar"></div>
+
+            <header class="card-header">
+                <h1>✨ Comunidad de Notas ✨</h1>
+                <p class="subtitle">Escribe tu opinión, añade la hora mágica y comparte con el grupo.</p>
+            </header>
+
+            <section class="form-section">
+                <form id="comment-form">
+                    <label for="comment-input" class="input-label">Escribe tu comentario:</label>
+                    <textarea id="comment-input" placeholder="Escribe un comentario positivo aquí..." required></textarea>
+                    
+                    <div class="btn-container">
+                        <button type="submit" class="btn-submit">💖 Publicar Comentario</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="comments-section" aria-labelledby="section-title">
+                <h2 id="section-title">Comentarios Recientes 💭</h2>
+                
+                <div id="comments-container">
+                    <p class="no-comments">Nadie ha escrito aún... ¡Sé la primera persona! 💕</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
